@@ -6,8 +6,7 @@
 <br/>
 <br/>
 
-![Focus](https://img.shields.io/badge/FOCUS-ARABIC%20NLP-7C3AED?labelColor=0B1020&style=for-the-badge)
-![Based in](https://img.shields.io/badge/ESI%20ALGIERS-COMPUTER%20SCIENCE%20STUDENT-0891B2?labelColor=0B1020&style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-NLP-7C3AED?labelColor=0B1020&style=for-the-badge)![Based in](https://img.shields.io/badge/ESI%20ALGIERS-COMPUTER%20SCIENCE%20STUDENT-0891B2?labelColor=0B1020&style=for-the-badge)
 ![Open to](https://img.shields.io/badge/OPEN%20TO-NLP%20INTERNSHIPS%20%26%20RESEARCH%20COLLABS-34D399?labelColor=0B1020&style=for-the-badge)
 
 </div>
