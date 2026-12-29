@@ -66,7 +66,7 @@ class Meriem:
 <img src="assets/h-work.svg" alt="04 Selected work" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/Lamri-Meriem/elevvo-nlp-internship"><img src="assets/proj-qa1.svg" alt="QA with DistilBERT: 86.88 F1 on SQuAD v1.1" width="80%" /></a>
+  <a href="https://github.com/Lamri-Meriem/elevvo-nlp-internship"><img src="assets/proj-qa1.svg" alt="QA with RoBERTa: 90.14 F1 on SQuAD v1.1" width="80%" /></a>
   <br/>
   <a href="https://www.kaggle.com/competitions/nlp-getting-started"><img src="assets/proj-tweets1.svg" alt="Disaster Tweets classifier: 0.835 F1 on the Kaggle public leaderboard" width="80%" /></a>
   <br/>
